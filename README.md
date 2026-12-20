@@ -9,7 +9,7 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/sync-scroll-pro-tab-scr/jagebhfpngcppjngngieadoljohgombf"><img alt="Microsoft Edge Add-ons" src="https://img.shields.io/badge/Edge%20Add--ons-Install-0078D4?logo=microsoftedge&logoColor=white"></a>
   <a href="https://exus541.github.io/portfolio/details/syncscrollpro.html"><img alt="Website" src="https://img.shields.io/badge/Website-exus541.github.io-111827"></a>
   <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-34A853">
-  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-green"></a>
+  <a href="LICENSE"><img alt="License: CC BY-NC 4.0" src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey"></a>
 </p>
 
 <p align="center"><img src="store-assets/screenshots/screenshot-1-global-mode.png" alt="Sync Scroll Pro in global mode: all tabs scroll together" width="760"></p>
@@ -105,4 +105,8 @@ Pull requests are welcome. For larger changes, please open an issue first.
 
 ## License
 
-Released under the [MIT License](LICENSE).
+This project is licensed under [CC BY-NC 4.0](LICENSE) (Creative Commons Attribution-NonCommercial 4.0 International).
+
+- Free to use, share and adapt for non-commercial purposes.
+- Attribution is required: credit the author (exUs541), link to this repository and the license, and indicate changes.
+- Commercial use only by prior agreement with the author. Commercial licenses are available on request: contact [exUs541](https://github.com/exUs541).
