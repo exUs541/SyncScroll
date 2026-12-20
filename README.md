@@ -5,7 +5,7 @@
 ![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Available-brightgreen?logo=googlechrome)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
 ![Version](https://img.shields.io/badge/version-3.1.0-informational)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)
 
 ---
 
@@ -128,6 +128,10 @@ Pull requests are welcome! For major changes, please open an issue first.
 
 ---
 
-## 📄 License
+## License
 
-[MIT](LICENSE)
+This project is licensed under [CC BY-NC 4.0](LICENSE) (Creative Commons Attribution-NonCommercial 4.0 International).
+
+- Free to use, share and adapt for non-commercial purposes.
+- Attribution is required: credit the author (exUs541), link to this repository and the license, and indicate changes.
+- Commercial use only by prior agreement with the author. Commercial licenses are available on request: contact [exUs541](https://github.com/exUs541).
