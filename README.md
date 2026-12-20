@@ -2,7 +2,8 @@
 
 > Synchronize scrolling across multiple browser tabs — globally or in custom groups.
 
-![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Available-brightgreen?logo=googlechrome)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/mmnagcdibimlgbbdlkkdliojojignoda)
+[![Microsoft Edge Add-ons](https://img.shields.io/badge/Edge%20Add--ons-Install-0078D4?logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/sync-scroll-pro-tab-scr/jagebhfpngcppjngngieadoljohgombf)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
 ![Version](https://img.shields.io/badge/version-3.1.0-informational)
 ![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)
@@ -36,12 +37,12 @@
 ## 🚀 Installation
 
 ### From Chrome Web Store *(recommended)*
-1. Open the [Chrome Web Store listing](#) *(link will be added after publishing)*
+1. Open the [Chrome Web Store listing](https://chromewebstore.google.com/detail/mmnagcdibimlgbbdlkkdliojojignoda)
 2. Click **Add to Chrome**
 3. Done!
 
 ### From Microsoft Edge Add-ons
-1. Open the [Edge Add-ons listing](#) *(link will be added after publishing)*
+1. Open the [Edge Add-ons listing](https://microsoftedge.microsoft.com/addons/detail/sync-scroll-pro-tab-scr/jagebhfpngcppjngngieadoljohgombf)
 2. Click **Get**
 3. Done!
 
