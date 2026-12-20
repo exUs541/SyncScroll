@@ -2,7 +2,7 @@
 
 > Synchronize scrolling across multiple browser tabs — globally or in custom groups.
 
-![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Available-brightgreen?logo=googlechrome)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Available-brightgreen?logo=googlechrome)](https://chromewebstore.google.com/detail/mmnagcdibimlgbbdlkkdliojojignoda)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
 ![Version](https://img.shields.io/badge/version-3.1.0-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -29,19 +29,19 @@
 
 ## 📸 Screenshot
 
-<!-- Add screenshot here after publishing -->
+![Sync Scroll Pro: all tabs mode](store-assets/screenshot_1_global_mode.png)
 
 ---
 
 ## 🚀 Installation
 
 ### From Chrome Web Store *(recommended)*
-1. Open the [Chrome Web Store listing](#) *(link will be added after publishing)*
+1. Open the [Chrome Web Store listing](https://chromewebstore.google.com/detail/mmnagcdibimlgbbdlkkdliojojignoda)
 2. Click **Add to Chrome**
 3. Done!
 
 ### From Microsoft Edge Add-ons
-1. Open the [Edge Add-ons listing](#) *(link will be added after publishing)*
+1. Edge Add-ons listing: coming soon. Until then, Edge can install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/mmnagcdibimlgbbdlkkdliojojignoda) (allow extensions from other stores when Edge asks).
 2. Click **Get**
 3. Done!
 
