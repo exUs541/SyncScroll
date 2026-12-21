@@ -9,6 +9,7 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/sync-scroll-pro-tab-scr/jagebhfpngcppjngngieadoljohgombf"><img alt="Microsoft Edge Add-ons" src="https://img.shields.io/badge/Edge%20Add--ons-Install-0078D4?logo=microsoftedge&logoColor=white"></a>
   <a href="https://exus541.github.io/portfolio/details/syncscrollpro.html"><img alt="Website" src="https://img.shields.io/badge/Website-exus541.github.io-111827"></a>
   <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-34A853">
+  <a href="https://github.com/exUs541/SyncScroll/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/exUs541/SyncScroll/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="License: CC BY-NC 4.0" src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey"></a>
 </p>
 
@@ -101,7 +102,7 @@ The extension runs straight from this folder, there is no build step.
 
 Data flow: a tab scrolls, `content.js` tells `background.js`, which tells `content.js` in the linked tabs, and they scroll to the same position.
 
-Pull requests are welcome. For larger changes, please open an issue first.
+Contributions are welcome, see [CONTRIBUTING](.github/CONTRIBUTING.md). Please report security problems privately, see [SECURITY](.github/SECURITY.md).
 
 ## License
 
